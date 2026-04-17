@@ -51,7 +51,5 @@ npm run dev
 - 다중 사용자 접속 시 커서/접속자 상태 동기화 여부
 - 네트워크 지연 상황에서 입력 반응성 유지 여부
 
-## 참고 문서
-
-- 구체적인 개발 단계와 체크리스트: `realtime-collaboration-frontend-guide.md`
+# WebSocket
 # WebSocket
